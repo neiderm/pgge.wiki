@@ -6,4 +6,5 @@ Expected:
 Actual:
   "Tank" selected on SelectScreen becomes the "Tank" shooter on the shootme screen.
  
- 
+Landscape (goonpatrol)
+Mesh subdivided to 64x64 size
